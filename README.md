@@ -1,4 +1,4 @@
-# Spam Message Classifier (Naive Bayes from Scratch)
+# SpamFilter
 
 A simple spam vs ham (normal message) classifier built using the
 Naive Bayes algorithm, implemented from scratch in pure Python
